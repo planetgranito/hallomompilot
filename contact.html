@@ -196,6 +196,19 @@
     }
     .footer-inner{display:grid;grid-template-columns:1.45fr .9fr .7fr .7fr;gap:24px;align-items:start}
     .footer-brand{display:flex;align-items:center}
+    .footer-powered{
+      margin-top:24px;padding-top:24px;border-top:1px solid var(--line);
+      display:flex;flex-direction:column;align-items:flex-start;gap:10px
+    }
+    .footer-powered-label{
+      font-size:12px;font-weight:500;color:#7a7a76;letter-spacing:.02em
+    }
+    .footer-powered-link{
+      display:inline-flex;align-items:center;text-decoration:none;line-height:0
+    }
+    .footer-powered-link img{
+      width:190px;height:160px;object-fit:contain;display:block
+    }
     .footer-logos-row{
       margin-top:28px;padding-top:24px;border-top:1px solid var(--line);
       display:flex;flex-direction:column;gap:12px
@@ -497,6 +510,12 @@
           <a href="https://wa.me/918086207113" target="_blank" rel="noopener noreferrer">WhatsApp</a>
           <a href="mailto:hallo@hallohom.com">Email</a>
         </div>
+      </div>
+      <div class="wrap footer-powered">
+        <div class="footer-powered-label">Powered by</div>
+        <a class="footer-powered-link" href="https://flopai.co/" target="_blank" rel="noopener noreferrer" aria-label="Powered by flop AI">
+          <img src="https://i.ibb.co/mrr4Fx2b/Chat-GPT-Image-Sep-2-2026-05-12-16-PM.png" alt="flop AI">
+        </a>
       </div>
       <div class="wrap footer-logos-row">
         <div class="footer-cert-title">Certified &amp; Registered</div>
